@@ -1,0 +1,9 @@
+What exactly is a social bot? This term became quite frequent especially in relation to the debates on the Internet about Brexit and the election of Donald Trump as president of the United States. The social media bots are a kind of chatbot that is used in social networks to influence the debates of social networks, so in the federal elections in Germany in 2017 many feared its massive impact. But is his influence really that significant? What is [Social Media](https://abcnewshub.com/what-is-soci_``_al-media-bots-functions-and-types-of-social-media-bots/)
+
+ 
+
+The bots of social networks pass [Scripting attacks](https://abcnewshub.com/what-is-social-media-bots-functions-and-types-of-social-media-bots/), if they do not indicate that they are machines, they are classified as false accounts. Other users believe that they are human based on their profile data. This type of bots is often used to disseminate opinions on social networks or encourage debate among its users.
+
+ 
+
+Companies use social media bots for commercial purposes, for example, to simulate that their products have greater popularity and also to write positive evaluations about them, but they are also used for political purposes, in such a way that they influence public discussion by positioning themselves for a determined party or politician. To discredit the opponent, the social media bots use some misinformation , so it is not surprising that this technology is usually associated with terms such as “fake news” (false news), “hate speech” (hate speech), “filter bubble” “, That is, bubble filters or” feedback loops “
